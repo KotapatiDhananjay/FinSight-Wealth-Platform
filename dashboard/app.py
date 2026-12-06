@@ -184,6 +184,16 @@ st.markdown(
     unsafe_allow_html=True
 )
 
+# The supplied investable universe contains equities only. Show this limitation
+# before presenting a portfolio so the profile's equity band is not misrepresented.
+if float(profile["max_equity_pct"]) < 100:
+    st.warning(
+        "The current dataset contains only equities. This portfolio will therefore "
+        "have 100% equity exposure and cannot satisfy this profile's maximum equity "
+        f"allocation of {profile['max_equity_pct']}%. Add bonds/cash instruments "
+        "before treating the output as a profile-compliant portfolio."
+    )
+
 
 profile_col1, profile_col2, profile_col3, profile_col4 = (
     st.columns(4)
