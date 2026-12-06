@@ -1,0 +1,30 @@
+{
+  "portfolio_rows": 180,
+  "portfolio_assets": [
+    "RELIANCE",
+    "TCS",
+    "HDFCBANK",
+    "INFY",
+    "ICICIBANK",
+    "WIPRO",
+    "BAJFINANCE",
+    "HCLTECH"
+  ],
+  "portfolio_start": "2025-01-02",
+  "portfolio_end": "2025-09-10",
+  "return_observations": 179,
+  "risk_profile_count": 4,
+  "risk_profiles": [
+    "conservative",
+    "moderate",
+    "aggressive",
+    "very_aggressive"
+  ],
+  "market_signal_rows": 900,
+  "market_signal_tickers": 20,
+  "market_signal_start": "2023-01-03",
+  "market_signal_end": "2024-12-31",
+  "market_signal_overlaps_portfolio_period": false,
+  "market_signals_used_as_model_features": false,
+  "market_signal_reason": "Market-signal dates do not overlap the portfolio price period; signals are ingested and documented but not merged to avoid temporal leakage/misalignment."
+}
