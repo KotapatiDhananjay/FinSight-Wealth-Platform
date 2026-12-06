@@ -1,41 +1,37 @@
+from pathlib import Path
 import pandas as pd
 
-
-def load_portfolio_data():
-    file_path = "data/finsight_portfolio_data.csv"
-
-    df = pd.read_csv(file_path)
-
-    print("Portfolio Dataset Loaded Successfully")
-    print("--------------------------------------")
-    print("Shape:", df.shape)
-    print("\nColumns:")
-    print(df.columns.tolist())
-
-    print("\nFirst 5 rows:")
-    print(df.head())
-
-    return df
+PROJECT_ROOT = Path(__file__).resolve().parents[1]
+DATA_DIR = PROJECT_ROOT / "data"
 
 
-def load_risk_profiles():
-    file_path = "data/finsight_risk_profiles.csv"
+def _read_csv(filename: str, data_dir: str | Path | None = None) -> pd.DataFrame:
+    directory = Path(data_dir) if data_dir is not None else DATA_DIR
+    path = directory / filename
+    if not path.is_file():
+        raise FileNotFoundError(f"Required dataset not found: {path}")
+    return pd.read_csv(path)
 
-    df = pd.read_csv(file_path)
 
-    print("\nRisk Profile Dataset Loaded Successfully")
-    print("----------------------------------------")
-    print("Shape:", df.shape)
+def load_portfolio_data(data_dir: str | Path | None = None) -> pd.DataFrame:
+    """Load the historical portfolio price dataset."""
+    return _read_csv("finsight_portfolio_data.csv", data_dir)
 
-    print("\nColumns:")
-    print(df.columns.tolist())
 
-    print("\nFirst 5 rows:")
-    print(df.head())
+def load_risk_profiles(data_dir: str | Path | None = None) -> pd.DataFrame:
+    """Load the four investor risk profiles."""
+    return _read_csv("finsight_risk_profiles.csv", data_dir)
 
-    return df
+
+def load_market_signals(data_dir: str | Path | None = None) -> pd.DataFrame:
+    """Load market signals; these are not merged unless dates align."""
+    return _read_csv("finsight_market_signals.csv", data_dir)
 
 
 if __name__ == "__main__":
-    portfolio_data = load_portfolio_data()
-    risk_profiles = load_risk_profiles()
+    portfolio = load_portfolio_data()
+    profiles = load_risk_profiles()
+    signals = load_market_signals()
+    print(f"Portfolio data: {portfolio.shape}")
+    print(f"Risk profiles: {profiles.shape}")
+    print(f"Market signals: {signals.shape}")

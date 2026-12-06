@@ -1,4 +1,4 @@
-from data_loader import load_portfolio_data
+from src.data_loader import load_portfolio_data
 
 
 df = load_portfolio_data()

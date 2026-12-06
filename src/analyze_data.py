@@ -1,6 +1,6 @@
 import pandas as pd
 
-from data_loader import load_portfolio_data, load_risk_profiles
+from src.data_loader import load_portfolio_data, load_risk_profiles
 
 
 # Load datasets

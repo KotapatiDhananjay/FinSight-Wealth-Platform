@@ -1,7 +1,7 @@
 import pandas as pd
 import plotly.express as px
 
-from optimizer import (
+from src.optimizer import (
     optimize_portfolio,
     calculate_metrics
 )

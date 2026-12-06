@@ -1,23 +1,27 @@
-@"
-# Virtual environment
+# Python environments
 venv/
 .venv/
+.env
+.env.*
 
-# Python cache
+# Python cache and test artifacts
 __pycache__/
 *.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
 
 # Jupyter
 .ipynb_checkpoints/
 
-# IDE
+# IDE/editor
 .vscode/
 .idea/
 
-# Environment variables
-.env
-.env.*
+# MLflow local tracking database/artifacts
+mlruns/
 
-# Logs
+# Logs and temporary files
 *.log
-"@ | Set-Content .gitignore
+*.tmp
+.DS_Store

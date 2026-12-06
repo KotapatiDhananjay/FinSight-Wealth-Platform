@@ -1,7 +1,7 @@
 import pandas as pd
 import numpy as np
 
-from data_loader import load_portfolio_data
+from src.data_loader import load_portfolio_data
 
 
 # --------------------------------------------------

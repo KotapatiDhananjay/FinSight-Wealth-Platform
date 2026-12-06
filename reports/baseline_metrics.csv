@@ -1,0 +1,5 @@
+profile,expected_return,annualized_risk,sharpe_ratio,target_risk,risk_appetite_rank,profile_target_return_pct,profile_max_drawdown_pct,investment_horizon_yrs,equity_exposure_pct,min_equity_pct,max_equity_pct,equity_band_status
+conservative,0.08844465110394384,0.08544938544547295,1.0350530977239412,0.08544938544547293,0.15,7.5,2.5,3,100.0,10.0,40.0,not_satisfied_by_current_universe
+moderate,0.15957593287679014,0.09664097437730901,1.6512243787378251,0.09664097437730139,0.41666666666666663,9.0,10.0,7,100.0,40.0,70.0,not_satisfied_by_current_universe
+aggressive,0.23069495884172503,0.11530552273299907,2.000727748105537,0.11530552273299717,0.6833333333333333,10.2,16.2,15,100.0,65.0,95.0,not_satisfied_by_current_universe
+very_aggressive,0.29065837105741266,0.1384530765473108,2.099327644467993,0.1384530765473108,0.95,11.0,20.0,20,100.0,80.0,110.0,within_profile_band

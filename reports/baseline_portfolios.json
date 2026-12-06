@@ -1,0 +1,89 @@
+{
+  "conservative": {
+    "expected_return": 0.08844465110394384,
+    "risk": 0.08544938544547295,
+    "sharpe_ratio": 1.0350530977239412,
+    "target_risk": 0.08544938544547293,
+    "risk_appetite": 0.15,
+    "appetite": 0.15,
+    "expected_return_pct": 7.5,
+    "max_drawdown_pct": 2.5,
+    "min_equity_pct": 10.0,
+    "max_equity_pct": 40.0,
+    "investment_horizon_yrs": 3,
+    "weights": {
+      "RELIANCE": 0.0828699638385425,
+      "TCS": 0.07507266776210594,
+      "HDFCBANK": 0.07117791252195085,
+      "INFY": 0.2141507363816674,
+      "ICICIBANK": 0.10887763311529314,
+      "WIPRO": 0.12770609778552344,
+      "BAJFINANCE": 0.16821497352966908,
+      "HCLTECH": 0.1519300150652477
+    }
+  },
+  "moderate": {
+    "expected_return": 0.15957593287679014,
+    "risk": 0.09664097437730901,
+    "sharpe_ratio": 1.6512243787378251,
+    "target_risk": 0.09664097437730139,
+    "risk_appetite": 0.41666666666666663,
+    "appetite": 0.41666666666666663,
+    "expected_return_pct": 9.0,
+    "max_drawdown_pct": 10.0,
+    "min_equity_pct": 40.0,
+    "max_equity_pct": 70.0,
+    "investment_horizon_yrs": 7,
+    "weights": {
+      "RELIANCE": 0.07023936081636238,
+      "TCS": 0.04091921634628967,
+      "HDFCBANK": 0.03373176956228785,
+      "INFY": 0.2675781618518904,
+      "ICICIBANK": 0.1934367408314088,
+      "WIPRO": 0.12632485175492472,
+      "BAJFINANCE": 0.1020964416361541,
+      "HCLTECH": 0.16567345720068205
+    }
+  },
+  "aggressive": {
+    "expected_return": 0.23069495884172503,
+    "risk": 0.11530552273299907,
+    "sharpe_ratio": 2.000727748105537,
+    "target_risk": 0.11530552273299717,
+    "risk_appetite": 0.6833333333333333,
+    "appetite": 0.6833333333333333,
+    "expected_return_pct": 10.2,
+    "max_drawdown_pct": 16.2,
+    "min_equity_pct": 65.0,
+    "max_equity_pct": 95.0,
+    "investment_horizon_yrs": 15,
+    "weights": {
+      "RELIANCE": 0.056657754882305233,
+      "TCS": 0.0058260315724843765,
+      "INFY": 0.32092632494392476,
+      "ICICIBANK": 0.278107409715122,
+      "WIPRO": 0.12417957301070043,
+      "BAJFINANCE": 0.03516570128694603,
+      "HCLTECH": 0.17913720458851728
+    }
+  },
+  "very_aggressive": {
+    "expected_return": 0.29065837105741266,
+    "risk": 0.1384530765473108,
+    "sharpe_ratio": 2.099327644467993,
+    "target_risk": 0.1384530765473108,
+    "risk_appetite": 0.95,
+    "appetite": 0.95,
+    "expected_return_pct": 11.0,
+    "max_drawdown_pct": 20.0,
+    "min_equity_pct": 80.0,
+    "max_equity_pct": 110.0,
+    "investment_horizon_yrs": 20,
+    "weights": {
+      "INFY": 0.34999999999999987,
+      "ICICIBANK": 0.35,
+      "WIPRO": 0.03396346907215725,
+      "HCLTECH": 0.2660365309278427
+    }
+  }
+}
